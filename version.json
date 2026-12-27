@@ -1,6 +1,6 @@
 {
-  "versionCode": 6,
-  "versionName": "0.1.5",
-  "apkUrl": "https://github.com/www1246005180-ux/dongdian-community/releases/download/v0.1.5/dongdian-community-v0.1.5.apk",
-  "notes": "手机端首页顶部全新极简科技风：左侧圆形用户头像，右侧搜索图标按钮与每日签到按钮；电脑版个人中心同步 APP 真实数据。"
+  "versionCode": 7,
+  "versionName": "0.1.6",
+  "apkUrl": "https://cloady-backend-zip-wy5y7647-zhixian-zheng.cloady.cc/download/dongdian-community-v0.1.6.apk",
+  "notes": "手机端顶部极简科技风（圆形头像 + 搜索 + 每日签到）；更新检查与下载改为国内直连；电脑版个人中心同步 APP 真实数据。"
 }
