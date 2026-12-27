@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "0.1.3",
-  "apkUrl": "https://github.com/www1246005180-ux/dongdian-community/releases/download/v0.1.3/dongdian-community-v0.1.3.apk",
-  "notes": "「我的」页面顶部新增设置按钮，可直接进入设置与账号管理；注册登录为账号密码方式；包含最新用户中心与「我的」页面改版。"
+  "versionCode": 5,
+  "versionName": "0.1.4",
+  "apkUrl": "https://github.com/www1246005180-ux/dongdian-community/releases/download/v0.1.4/dongdian-community-v0.1.4.apk",
+  "notes": "全新适配各分辨率的应用图标与深空品牌启动页；「我的」页面顶部新增设置按钮；注册登录为账号密码方式。"
 }
