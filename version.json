@@ -1,6 +1,6 @@
 {
-  "versionCode": 18,
-  "versionName": "0.1.17",
-  "apkUrl": "https://cloady-backend-zip-wy5y7647-zhixian-zheng.cloady.cc/download/dongdian-community-v0.1.17.apk",
-  "notes": "修复 IM 页面顶栏与标题重叠、悬浮按钮遮挡发送、好友申请同意与群聊消息/解散问题，统一极简白。"
+  "versionCode": 19,
+  "versionName": "0.1.18",
+  "apkUrl": "https://cloady-backend-zip-wy5y7647-zhixian-zheng.cloady.cc/download/dongdian-community-v0.1.18.apk",
+  "notes": "新增用户短 ID：注册随机 6 位数字，可自定义 1-8 位字母数字（每月一次、全局唯一），好友支持按 ID 搜索添加。"
 }
