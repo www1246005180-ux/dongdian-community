@@ -1,6 +1,6 @@
 {
-  "versionCode": 19,
-  "versionName": "0.1.18",
-  "apkUrl": "https://cloady-backend-zip-wy5y7647-zhixian-zheng.cloady.cc/download/dongdian-community-v0.1.18.apk",
-  "notes": "新增用户短 ID：注册随机 6 位数字，可自定义 1-8 位字母数字（每月一次、全局唯一），好友支持按 ID 搜索添加。"
+  "versionCode": 20,
+  "versionName": "0.1.19",
+  "apkUrl": "https://cloady-backend-zip-wy5y7647-zhixian-zheng.cloady.cc/download/dongdian-community-v0.1.19.apk",
+  "notes": "APP 右下角三入口悬浮菜单、探索工具真实在线工具页、全平台视频解析介绍与平台标识，全面统一极简白；电脑版不变。"
 }
