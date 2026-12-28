@@ -1,6 +1,6 @@
 {
-  "versionCode": 14,
-  "versionName": "0.1.13",
-  "apkUrl": "https://cloady-backend-zip-wy5y7647-zhixian-zheng.cloady.cc/download/dongdian-community-v0.1.13.apk",
-  "notes": "视频工具箱统一为极简白主题，与手机版视觉风格一致；保留 ?theme=dark 可回退深色。"
+  "versionCode": 15,
+  "versionName": "0.1.14",
+  "apkUrl": "https://cloady-backend-zip-wy5y7647-zhixian-zheng.cloady.cc/download/dongdian-community-v0.1.14.apk",
+  "notes": "统一所有手机版顶栏尺寸与按钮；适配热门工具品牌图标；补充短视频解析详细使用说明，功能不变。"
 }
