@@ -1,6 +1,6 @@
 {
-  "versionCode": 17,
-  "versionName": "0.1.16",
-  "apkUrl": "https://cloady-backend-zip-wy5y7647-zhixian-zheng.cloady.cc/download/dongdian-community-v0.1.16.apk",
-  "notes": "社区页升级为好友聊天与社区广场双核心，并统一为极简白视觉风格。"
+  "versionCode": 18,
+  "versionName": "0.1.17",
+  "apkUrl": "https://cloady-backend-zip-wy5y7647-zhixian-zheng.cloady.cc/download/dongdian-community-v0.1.17.apk",
+  "notes": "修复 IM 页面顶栏与标题重叠、悬浮按钮遮挡发送、好友申请同意与群聊消息/解散问题，统一极简白。"
 }
