@@ -1,6 +1,6 @@
 {
-  "versionCode": 20,
-  "versionName": "0.1.19",
-  "apkUrl": "https://cloady-backend-zip-wy5y7647-zhixian-zheng.cloady.cc/download/dongdian-community-v0.1.19.apk",
-  "notes": "APP 右下角三入口悬浮菜单、探索工具真实在线工具页、全平台视频解析介绍与平台标识，全面统一极简白；电脑版不变。"
+  "versionCode": 21,
+  "versionName": "0.1.20",
+  "apkUrl": "https://cloady-backend-zip-wy5y7647-zhixian-zheng.cloady.cc/download/dongdian-community-v0.1.20.apk",
+  "notes": "修复 APP 首页「视频解析」入口页：全平台视频解析标题、介绍、支持平台 Logo 与使用步骤，统一极简白并修复原生解析请求地址。"
 }
