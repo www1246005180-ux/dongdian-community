@@ -1,6 +1,6 @@
 {
-  "versionCode": 15,
-  "versionName": "0.1.14",
-  "apkUrl": "https://cloady-backend-zip-wy5y7647-zhixian-zheng.cloady.cc/download/dongdian-community-v0.1.14.apk",
-  "notes": "统一所有手机版顶栏尺寸与按钮；适配热门工具品牌图标；补充短视频解析详细使用说明，功能不变。"
+  "versionCode": 16,
+  "versionName": "0.1.15",
+  "apkUrl": "https://cloady-backend-zip-wy5y7647-zhixian-zheng.cloady.cc/download/dongdian-community-v0.1.15.apk",
+  "notes": "全面升级社区与个人中心：兴趣圈子、腾讯云 IM 群聊、四分类消息中心、好友完善、关注流、达人页、悬赏积分与系统通知聚合。"
 }
