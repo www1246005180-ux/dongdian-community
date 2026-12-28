@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "0.1.10",
-  "apkUrl": "https://cloady-backend-zip-wy5y7647-zhixian-zheng.cloady.cc/download/dongdian-community-v0.1.10.apk",
-  "notes": "启动仅显示 3 秒极简动画；所有页面签到去除文字改为线性图标；APP 启动显示登录/注册；更换全新品牌图标。"
+  "versionCode": 12,
+  "versionName": "0.1.11",
+  "apkUrl": "https://cloady-backend-zip-wy5y7647-zhixian-zheng.cloady.cc/download/dongdian-community-v0.1.11.apk",
+  "notes": "修复原生 APP 更新提示：冷启动登录页也会检查版本并弹出极简白升级窗；保留 3 秒启动动画、全新图标与登录入口。"
 }
