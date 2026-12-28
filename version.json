@@ -1,6 +1,6 @@
 {
-  "versionCode": 21,
-  "versionName": "0.1.20",
-  "apkUrl": "https://cloady-backend-zip-wy5y7647-zhixian-zheng.cloady.cc/download/dongdian-community-v0.1.20.apk",
-  "notes": "修复 APP 首页「视频解析」入口页：全平台视频解析标题、介绍、支持平台 Logo 与使用步骤，统一极简白并修复原生解析请求地址。"
+  "versionCode": 22,
+  "versionName": "0.1.21",
+  "apkUrl": "https://cloady-backend-zip-wy5y7647-zhixian-zheng.cloady.cc/download/dongdian-community-v0.1.21.apk",
+  "notes": "首页机器人升级为「懂点 AI」第一阶段：保留形象动画、点击打开极简白对话界面、站内真实数据检索与额度保护；实时语音待 TRTC AI 2.0 开通。"
 }
