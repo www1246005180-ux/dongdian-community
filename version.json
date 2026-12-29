@@ -1,6 +1,6 @@
 {
-  "versionCode": 25,
-  "versionName": "0.1.24",
-  "apkUrl": "https://cloady-backend-zip-wy5y7647-zhixian-zheng.cloady.cc/download/dongdian-community-v0.1.24.apk",
-  "notes": "接入新版「懂点助手悬浮面板」：玻璃拟态悬浮聊天、建议词、启动音效、悬浮语音舞台与四态视觉；文字问答基于站内实时数据，语音待 TRTC AI 2.0 开通。"
+  "versionCode": 26,
+  "versionName": "0.1.25",
+  "apkUrl": "https://cloady-backend-zip-wy5y7647-zhixian-zheng.cloady.cc/download/dongdian-community-v0.1.25.apk",
+  "notes": "优化「我的」页面：移除顶部三个按钮，四大功能板块改为默认收起的单开手风琴菜单，保留全部功能与极简白风格。"
 }
