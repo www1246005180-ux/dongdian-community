@@ -1,6 +1,6 @@
 {
-  "versionCode": 23,
-  "versionName": "0.1.22",
-  "apkUrl": "https://cloady-backend-zip-wy5y7647-zhixian-zheng.cloady.cc/download/dongdian-community-v0.1.22.apk",
-  "notes": "首页机器人替换为「懂点」AI 助手吉祥物：双帧眨眼、漂浮投影、前后分层环轨公转、点击弹跳气泡与 say() 接口，适配手机 H5 与 App WebView。"
+  "versionCode": 24,
+  "versionName": "0.1.23",
+  "apkUrl": "https://cloady-backend-zip-wy5y7647-zhixian-zheng.cloady.cc/download/dongdian-community-v0.1.23.apk",
+  "notes": "首页「懂点」AI 助手吉祥物回到欢迎卡片右侧原位置，调整尺寸与气泡位置，保留全部动画与交互。"
 }
