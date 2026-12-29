@@ -1,6 +1,6 @@
 {
-  "versionCode": 22,
-  "versionName": "0.1.21",
-  "apkUrl": "https://cloady-backend-zip-wy5y7647-zhixian-zheng.cloady.cc/download/dongdian-community-v0.1.21.apk",
-  "notes": "首页机器人升级为「懂点 AI」第一阶段：保留形象动画、点击打开极简白对话界面、站内真实数据检索与额度保护；实时语音待 TRTC AI 2.0 开通。"
+  "versionCode": 23,
+  "versionName": "0.1.22",
+  "apkUrl": "https://cloady-backend-zip-wy5y7647-zhixian-zheng.cloady.cc/download/dongdian-community-v0.1.22.apk",
+  "notes": "首页机器人替换为「懂点」AI 助手吉祥物：双帧眨眼、漂浮投影、前后分层环轨公转、点击弹跳气泡与 say() 接口，适配手机 H5 与 App WebView。"
 }
