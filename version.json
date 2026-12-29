@@ -1,6 +1,6 @@
 {
-  "versionCode": 24,
-  "versionName": "0.1.23",
-  "apkUrl": "https://cloady-backend-zip-wy5y7647-zhixian-zheng.cloady.cc/download/dongdian-community-v0.1.23.apk",
-  "notes": "首页「懂点」AI 助手吉祥物回到欢迎卡片右侧原位置，调整尺寸与气泡位置，保留全部动画与交互。"
+  "versionCode": 25,
+  "versionName": "0.1.24",
+  "apkUrl": "https://cloady-backend-zip-wy5y7647-zhixian-zheng.cloady.cc/download/dongdian-community-v0.1.24.apk",
+  "notes": "接入新版「懂点助手悬浮面板」：玻璃拟态悬浮聊天、建议词、启动音效、悬浮语音舞台与四态视觉；文字问答基于站内实时数据，语音待 TRTC AI 2.0 开通。"
 }
